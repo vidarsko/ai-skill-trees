@@ -7,6 +7,19 @@ All notable changes to this project are recorded here. The format follows
 The website pins a tag rather than tracking `main`, so a release here is what makes a change
 visible at aiskilltrees.com.
 
+## [0.45.0] - 2026-12-08
+
+### Changed
+
+- **Diagnostic questions: the teacher chooses how many.** A new choice on the card, "Number of
+  questions", with 1, 3, 5 and 10 as buttons and a stepper for anything from 1 to 20; three by
+  default. The purposes no longer fix the number themselves. With several questions, a goal gets
+  a second question only when it tests a different misconception.
+- **The follow-up for each wrong answer is always included**, and its switch is gone from the
+  card. Module `diagnostic-questions.json` 0.2.0: conditions `diagCountOne` and `diagCountMany`
+  replace `diagFollowUp`. In the language files, `make.diagnostic.countLabel` is new and
+  `extrasLabel` and `followUp` are removed.
+
 ## [0.44.0] - 2026-12-08
 
 ### Added

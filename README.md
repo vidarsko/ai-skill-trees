@@ -48,7 +48,7 @@ one row per node and resource; `tools/migrate-resources-to-rows.py` converts one
 builder when it is handed both files.
 
 **The names a `prompt` row takes are the ones in `prompts/`**: the instruction's own key from
-`manifest.json` — `node`, `exam`, `motivation`, `lessonPlan`, `miniTree`, `simulation` — and a section id from that
+`manifest.json` — `node`, `exam`, `motivation`, `lessonPlan`, `miniTree`, `simulation`, `diagnostic` — and a section id from that
 instruction's `groups`. A deployment publishes them all, section by section, at
 [aiskilltrees.com/prompts/](https://aiskilltrees.com/prompts/), and a composed instruction prints
 each section with its keyword in front of it — `tone: …` — under the heading of its group (`## Role and style`), so the name is also readable off the

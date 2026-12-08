@@ -7,6 +7,23 @@ All notable changes to this project are recorded here. The format follows
 The website pins a tag rather than tracking `main`, so a release here is what makes a change
 visible at aiskilltrees.com.
 
+## [0.44.0] - 2026-12-08
+
+### Added
+
+- **Diagnostic questions**, a fourth card under "Make a resource", next to the lesson plan, the
+  mini tree and the simulation. The teacher copies an instruction that makes an AI chat write
+  multiple-choice questions for the selected goals after Craig Barton's method (*How I Wish I'd
+  Taught Maths*, 2018): every wrong option stands for exactly one misconception, so the whole
+  class can answer at once and the teacher sees what they think. Barton's five rules are fixed
+  in the instruction, with rule 1 spelt out as both clear (the question cannot be misread) and
+  unambiguous (exactly one option is correct). The teacher chooses the use (prerequisites before
+  the lesson, a hinge question during it, or an exit ticket), the form (text or an HTML file for
+  the projector), whether the AI asks about the class first, and whether each wrong answer comes
+  with a follow-up. The defaults are during the lesson, text, straight away and follow-up on.
+  New module `prompts/diagnostic-questions.json` (0.1.0), manifest 3.2.0, twelve new conditions
+  (`diagHinge` … `diagFollowUp`), and the card's strings in all 41 language files.
+
 ## [0.43.0] - 2026-11-20
 
 ### Added

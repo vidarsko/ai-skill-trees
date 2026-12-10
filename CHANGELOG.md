@@ -7,6 +7,14 @@ All notable changes to this project are recorded here. The format follows
 The website pins a tag rather than tracking `main`, so a release here is what makes a change
 visible at aiskilltrees.com.
 
+## [0.45.1] - 2026-12-10
+
+### Changed
+
+- **Prerequisites are listed below "Show the instruction" and "Copy the instruction"** in a
+  node's panel, not above them. In trees where a goal has many prerequisites, the buttons were
+  far down and you had to scroll to reach them.
+
 ## [0.45.0] - 2026-12-08
 
 ### Changed

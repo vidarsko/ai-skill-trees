@@ -7,6 +7,15 @@ All notable changes to this project are recorded here. The format follows
 The website pins a tag rather than tracking `main`, so a release here is what makes a change
 visible at aiskilltrees.com.
 
+## [0.45.2] - 2026-12-10
+
+### Changed
+
+- **Multiple-choice tests no longer put the right answer in the same place every time.** With
+  closed or mixed tasks, the test generator now tells the AI to spread the correct answers across
+  the option positions, so no letter is right more often than the others and the student cannot
+  guess from a pattern. `test-generator.json` 2.2.0 → 2.2.1 (`formatClosed`, `formatMixed`).
+
 ## [0.45.1] - 2026-12-10
 
 ### Changed

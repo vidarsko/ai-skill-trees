@@ -7,6 +7,26 @@ All notable changes to this project are recorded here. The format follows
 The website pins a tag rather than tracking `main`, so a release here is what makes a change
 visible at aiskilltrees.com.
 
+## [0.46.0] - 2026-12-18
+
+### Changed
+
+- **The top line of a tree is three buttons instead of a sentence.** A round arrow back to the
+  tree catalogue, the subject name in a pill that opens "About the course", and a round warning
+  triangle that opens "Safety". The arrow and triangle are the menu's low-poly icons in a ring of
+  their colour. The three always take the same width, set by a typical phone, so the line looks
+  the same on a phone and a large screen. The subject name is centred and gets the largest text
+  that fits, on one line or on two when that allows larger text. A dark line separates the row
+  from the tree.
+- **"Make your own tree: aiskilltrees.com" only appears in a downloaded tree**, where it is the
+  only way back to the method. There the arrow goes to `https://aiskilltrees.com/trees/`.
+- **"About the course" has the subject name as its title**, above the facts.
+- **The menu no longer has "← All trees" or a close cross.** Back is the arrow at the top of the
+  page, and the menu closes on a click outside it, on Esc or on the menu button.
+- **Progress in the menu reads "3/44"** above the bar, with the list of empty rings to the left
+  and the list of green ticks to the right (the "clear all" and "mark all" icons). The full
+  sentence is the row's tooltip and accessible name.
+
 ## [0.45.2] - 2026-12-10
 
 ### Changed

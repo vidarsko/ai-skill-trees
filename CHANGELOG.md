@@ -7,6 +7,24 @@ All notable changes to this project are recorded here. The format follows
 The website pins a tag rather than tracking `main`, so a release here is what makes a change
 visible at aiskilltrees.com.
 
+## [0.47.0] - 2026-12-20
+
+### Changed
+
+- **The tick has three states.** A goal whose prerequisites are not yet mastered shows a grey
+  padlock in the ring; one that is ready to learn shows the grey tick; a mastered goal shows the
+  green tick. The same icon is on the card and in the detail panel. A locked goal can still be
+  marked as mastered by pressing the padlock.
+- **The detail panel has less text.** The status line ("Available — prerequisites are met") and
+  "Mark as mastered" are gone: the icon says the same. The tick stands first on the line under the
+  title, followed by the type label, both larger and the same height. The title is larger, and
+  "✕ Close" is a ring with a cross beside it.
+- **Copying and showing the instruction are icon buttons.** A filled button with two sheets copies
+  the instruction (a tick when copied), and an eye in a ring shows it (struck through while shown).
+  The text is the tooltip and accessible name.
+- **Safety is built like Help.** Each point has a small drawing beside it, and every text is
+  shorter, in all 41 languages.
+
 ## [0.46.0] - 2026-12-18
 
 ### Changed

@@ -7,6 +7,16 @@ All notable changes to this project are recorded here. The format follows
 The website pins a tag rather than tracking `main`, so a release here is what makes a change
 visible at aiskilltrees.com.
 
+## [0.47.1] - 2026-12-20
+
+### Fixed
+
+- **The top of the menu no longer disappears above the screen on iPhone.** The menu's height
+  limit used `100vh`, which in Safari on iPhone is taller than the visible screen, and it
+  subtracted too little for the menu button below it. The menu grew past the top edge, hiding
+  the progress row ("3/44" and the bar). The limit now uses `100dvh` and leaves room for the
+  button, so a long menu scrolls inside itself instead.
+
 ## [0.47.0] - 2026-12-20
 
 ### Changed

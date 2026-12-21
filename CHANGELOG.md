@@ -7,6 +7,46 @@ All notable changes to this project are recorded here. The format follows
 The website pins a tag rather than tracking `main`, so a release here is what makes a change
 visible at aiskilltrees.com.
 
+## [0.48.0] - 2026-12-21
+
+### Changed
+
+- **Controls are symbols everywhere, not only in the detail panel.** Every window now closes with
+  the ring and cross the detail panel has, instead of "✕ Close". Wherever an instruction is copied
+  (the detail panel, the four cards under "Make a resource", Test and Motivation), the same two
+  icon buttons stand: two sheets to copy (filled) and an eye to show it. Show opens the instruction
+  in a field under the card, and the field follows the choices. "Copy all" in the list of learning
+  goals is the copy icon, and it no longer appears in the lesson planner, where it made no sense; and "Download PDF" is an arrow into a tray (a clock while the PDF is made,
+  a warning triangle if it fails). The text is the tooltip and accessible name.
+- **Less text on the cards.** Difficulty in Test and the screen type for a simulation are symbols
+  only. The line explaining the chosen difficulty, task form or lesson type is gone; the
+  explanation is each button's tooltip, and a «?» beside "Lesson type", "Difficulty",
+  "Task form", "Use" and "Way of working" explains every option. The explanations for "Use" and
+  "Way of working" are new strings in all 41 languages: `make.diagnostic.purposeHints`,
+  `make.diagnostic.workflowHints` and `make.simulation.workflowHints`. A card's description sits behind a «?» beside its title,
+  and on Test and Motivation in the window's «?». "For:", "The test covers:" and the paper and
+  orientation under the print preview are gone. Back in "Make a resource" is the round arrow from
+  the top of the page.
+- **Status is the same ring everywhere.** Search shows the ring with a tick or padlock instead of
+  "✓ Mastered", "◇ Ready to learn" or "⊘ Needs first: A1"; that sentence is the tooltip. The list of
+  learning goals shows the padlock too.
+- **Help texts show the copy icon** where they used to name the button ("press «Copy the
+  instruction»"), in all 41 languages, through the placeholder `{copyIcon}` in `exam.help`,
+  `motivation.help` and `make.help`.
+
+### Fixed
+
+- **A «?» bubble stays inside its window** also when the «?» is far to the left.
+
+### Removed
+
+- 26 strings no longer used, from all 41 language files: `close`, `badges`, `aids.multipleNote`,
+  `detail.mastered`, `detail.available`, `lesson.button`, `lesson.title`, `lesson.minutesAria`,
+  `lesson.selectedOne`, `lesson.selectedMany`, `make.copy`, `make.forOne`, `make.forMany`,
+  `make.forLabel`, `make.htmlAfter`, `make.lesson.after`, `make.lesson.shorter`,
+  `make.lesson.longer`, `exam.desc`, `exam.none`, `exam.noneHint`, `exam.covers`,
+  `exam.coversOne`, `exam.coversLabel`, `exam.countAria` and `print.caption`.
+
 ## [0.47.1] - 2026-12-20
 
 ### Fixed

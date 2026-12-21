@@ -7,6 +7,20 @@ All notable changes to this project are recorded here. The format follows
 The website pins a tag rather than tracking `main`, so a release here is what makes a change
 visible at aiskilltrees.com.
 
+## [0.48.1] - 2026-12-21
+
+### Fixed
+
+- **A word wider than the card no longer pushes the tick out of it.** A long word such as
+  "Gjennomsnittsakselerasjon" had nowhere to break, so it ran past the text column. The step that
+  narrows a card to its text then measured the overflow and locked the text to that width, and the
+  tick was pushed past the card's edge (512 cards across the catalogue). Such a word is now split
+  with a hyphen: by the browser's own hyphenation for the page language, or, where the browser has
+  no dictionary for it, at syllable breaks the engine inserts as soft hyphens. Only cards that need
+  it are affected, and narrowing a card can no longer make its text wider than the room it has.
+- **The PDF shows the hyphen where a word is split, on the right line.** Chrome counts the drawn
+  hyphen as part of the letter after the break, which put that letter on the line above.
+
 ## [0.48.0] - 2026-12-21
 
 ### Changed

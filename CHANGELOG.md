@@ -7,6 +7,18 @@ All notable changes to this project are recorded here. The format follows
 The website pins a tag rather than tracking `main`, so a release here is what makes a change
 visible at aiskilltrees.com.
 
+## [0.49.2] - 2026-12-22
+
+### Changed
+
+- **All tests in learning mode start at medium difficulty.** The short test after every third goal
+  started at easy. A difficulty the student has chosen is still remembered.
+
+### Fixed
+
+- **The sketch shown before skipping a test follows one curve until the first test.** The line "With
+  tests" lay above "Without tests" from the start, as if a test helped before it was taken.
+
 ## [0.49.1] - 2026-12-22
 
 ### Changed

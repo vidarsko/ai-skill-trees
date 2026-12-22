@@ -7,6 +7,14 @@ All notable changes to this project are recorded here. The format follows
 The website pins a tag rather than tracking `main`, so a release here is what makes a change
 visible at aiskilltrees.com.
 
+## [0.49.1] - 2026-12-22
+
+### Changed
+
+- **The guide in learning mode waits three seconds before it opens**, so the student sees the screen
+  before the guide dims it. It stays away if the student has already ticked something off, opened a
+  window or left learning mode. "?" still opens it at once.
+
 ## [0.49.0] - 2026-12-22
 
 ### Added

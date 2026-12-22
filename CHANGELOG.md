@@ -7,6 +7,37 @@ All notable changes to this project are recorded here. The format follows
 The website pins a tag rather than tracking `main`, so a release here is what makes a change
 visible at aiskilltrees.com.
 
+## [0.49.0] - 2026-12-22
+
+### Added
+
+- **Learning mode: one learning goal at a time.** A button beside "Show the whole tree" replaces
+  the map with a single goal, and ticking it off brings the next one. The whole tree at once can be
+  too much to take in; this shows only what to do now. No path is stored. The next goal is worked
+  out each time: the highest one in the tree that is not ticked off, one level at a time across the
+  topics (`comparePathOrder` in `engine.js`). Goals ticked off in the map are therefore accounted
+  for. The tree reopens where the student left off, in the same browser.
+- **Tests along the way.** After every third goal there is a short test on those three, and after
+  every ninth a longer one with five tasks, built from every goal mastered so far. The student
+  chooses the difficulty, and the choice is remembered. The instruction carries a four-character
+  code that the AI is told to give only once the student has shown they can do it. This is a soft
+  lock: the code is readable in the instruction, and the test can be skipped after a short note on
+  why recalling helps.
+- **A guide and some encouragement.** A five-step guide opens when nothing is ticked off yet, and
+  sits behind "?" otherwise. Passing a test brings a short celebration, without movement for those
+  who have asked for less of it. A progress bar shows the whole course.
+- New sections in the instructions, used only in learning mode: `pathPosition` and `pathCovered` in
+  the practice tutor (2.3.0), which say how far the student has come and that a tick is their own
+  judgement, and `pathGate` in the test generator (2.3.0), which holds the code. Instructions copied
+  from the map do not contain them.
+- The interface strings (`path.*`) in all 41 languages. They are translated by AI and not read by
+  native speakers.
+
+### Changed
+
+- **"Easy" in Test is now very easy** (`difficultyEasy`): one goal and one step per task, the
+  simplest numbers and no traps. This applies to the ordinary test window too.
+
 ## [0.48.1] - 2026-12-21
 
 ### Fixed

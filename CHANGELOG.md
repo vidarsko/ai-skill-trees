@@ -7,6 +7,24 @@ All notable changes to this project are recorded here. The format follows
 The website pins a tag rather than tracking `main`, so a release here is what makes a change
 visible at aiskilltrees.com.
 
+## [0.50.1] - 2026-12-23
+
+### Added
+
+- **A small arrow with "Click" points at the copy button in learning mode** until it is pressed. Of
+  the three illustrated steps, only the first is a button. In all 41 languages, translated by AI.
+
+### Changed
+
+- **The session is explained with a figure instead of a paragraph:** one line per round, with the
+  same dots and squares as the row at the top.
+
+### Fixed
+
+- **The first test in learning mode has the difficulty choice too.** It was left out in 0.50.0.
+- **The buttons at the bottom no longer cover the text in learning mode** on phones and narrow
+  windows. The text now scrolls above them.
+
 ## [0.50.0] - 2026-12-23
 
 ### Changed

@@ -7,6 +7,19 @@ All notable changes to this project are recorded here. The format follows
 The website pins a tag rather than tracking `main`, so a release here is what makes a change
 visible at aiskilltrees.com.
 
+## [0.52.0] - 2026-12-23
+
+### Added
+
+- **The test generator, too, tips students in an old thread that a fresh chat for each session
+  works best** (`oldThread`), also for the tests in learning mode. `test-generator.json` 2.3.0 →
+  2.4.0.
+
+### Changed
+
+- **The tip is warmer:** it now opens with a hello. The wording is the same in both instructions, so
+  it moved to `shared.json` (1.4.3 → 1.5.0). `practice-tutor.json` 2.4.0 → 2.4.1.
+
 ## [0.51.0] - 2026-12-23
 
 ### Added

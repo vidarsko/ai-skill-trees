@@ -7,6 +7,14 @@ All notable changes to this project are recorded here. The format follows
 The website pins a tag rather than tracking `main`, so a release here is what makes a change
 visible at aiskilltrees.com.
 
+## [0.50.3] - 2026-12-23
+
+### Changed
+
+- **The goal card in learning mode says what to do with a concept or a fact:** "A2) Explain" or
+  "A2) Recall" above the name, so "Can you do this?" makes sense. Skills already have a verb in their
+  name and are unchanged. In all 41 languages, translated by AI.
+
 ## [0.50.2] - 2026-12-23
 
 ### Changed

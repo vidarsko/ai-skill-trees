@@ -7,6 +7,21 @@ All notable changes to this project are recorded here. The format follows
 The website pins a tag rather than tracking `main`, so a release here is what makes a change
 visible at aiskilltrees.com.
 
+## [0.50.2] - 2026-12-23
+
+### Changed
+
+- **The instruction can be read in learning mode again.** The eye is back under the copy button, on
+  goals and tests, so students can see what they paste.
+- **"If not:" is a proper heading**, and the last of the three figures looks like the "I know this"
+  button instead of an orange box.
+- **The button between the map and learning mode stands next to the menu button**, in both views, so
+  it no longer floats alone when the zoom buttons are hidden.
+
+### Fixed
+
+- **The progress bar is level with the icons on each side**, in learning mode and in the menu.
+
 ## [0.50.1] - 2026-12-23
 
 ### Added

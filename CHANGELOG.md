@@ -7,6 +7,25 @@ All notable changes to this project are recorded here. The format follows
 The website pins a tag rather than tracking `main`, so a release here is what makes a change
 visible at aiskilltrees.com.
 
+## [0.50.0] - 2026-12-23
+
+### Changed
+
+- **Learning mode explains itself, one screen at a time.** The five-step guide is gone. Each screen
+  shows only what the student needs right then: a welcome with the first three goals, then one goal
+  with "Can you do this?" (opens the description), three illustrated steps for practising with an
+  AI, and "I can do this!".
+- **Progress appears when it first means something.** Ticking off the first goal brings the biggest
+  celebration, where the bar for the whole course and the row for the session fill and move to the
+  top. Later goals get a small burst, and the next screen comes at once.
+- **A session is still nine goals, but the student sees three at first.** The full session appears,
+  with an explanation, once the first test is done. Each new session opens with its nine goals.
+- The first test has no difficulty choice; it is medium. The choice appears from the second test.
+- Learning mode no longer has a button for reading the instruction. It can still be read in the
+  map. The zoom buttons are hidden there.
+- Students already under way keep their place. New interface strings in all 41 languages,
+  translated by AI and not read by native speakers.
+
 ## [0.49.2] - 2026-12-22
 
 ### Changed

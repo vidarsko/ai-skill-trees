@@ -7,6 +7,15 @@ All notable changes to this project are recorded here. The format follows
 The website pins a tag rather than tracking `main`, so a release here is what makes a change
 visible at aiskilltrees.com.
 
+## [0.51.0] - 2026-12-23
+
+### Added
+
+- **The practice tutor tells students who carry on in an old thread that it pays to start a new
+  chat for each session** (`oldThread`). Many students paste every new instruction into the same
+  thread. It says so in one sentence, in its first message.
+  `practice-tutor.json` 2.3.0 → 2.4.0.
+
 ## [0.50.3] - 2026-12-23
 
 ### Changed
